@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Villa VR Experience</title>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+</head>
+<body>
+    <a-scene>
+    <a-sky src="Textures/sky.jpg"></a-sky> 
+       
+    <!-- Vila -->
+    <a-assets>
+        <a-asset-item id="villa" src="Models/modern_luxury_villa_house_building_home.glb"></a-asset-item>
+        <img id="grassTexture" src="Textures/grass.jpg">
+        <a-asset-item id="car" src="Models/CAR Model.glb"></a-asset-item>
+        <a-asset-item id="tree" src="Models/Tree.glb"></a-asset-item>
+        <a-asset-item id="dog" src="Models/Dog.glb"></a-asset-item>
+        <a-asset-item id="bed" src="Models/Bed.glb"></a-asset-item>
+        <a-asset-item id="bigtree" src="Models/Big Tree.glb"></a-asset-item>
+        <a-asset-item id="vine" src="Models/Vine Covered Tree.glb"></a-asset-item>
+        <a-asset-item id="couch" src="Models/Couch %7C Wide.glb"></a-asset-item>
+        <a-assets-item id="tv" src="Models/tv.glb"></a-assets-item>
+        <a-assets-item id="tvstand" src="Models/tv_bench__tv_table__tv_stand_wood.glb"></a-assets-item>
+        <a-assets-item id="sofa" src="Models/fabric_sofa_chair__cushionshome_decorarchwiz.glb"></a-assets-item>
+        <a-assets-item id="pot1" src="Models/flower_pot.glb"></a-assets-item>
+        <a-assets-item id="livingroom" src="Models/livingroom_furniture.glb"></a-assets-item>
+    
+    </a-assets>
+
+
+    <a-entity
+    gltf-model="#livingroom"
+    position="126 17 -110"
+    scale="5 5 5"
+    rotation="0 270 0">
+    </a-entity>
+
+    <a-entity
+    gltf-model="#pot1"
+    position="100 5.5 -80"
+    scale="2 2 2">
+    </a-entity>
+
+     <a-entity
+    gltf-model="#pot1"
+    position="130 5.5 -80"
+    scale="2 2 2">
+    </a-entity>
+
+     <a-entity
+    gltf-model="#pot1"
+    position="100 5.5 -150"
+    scale="2 2 2">
+    </a-entity>
+
+     <a-entity
+    gltf-model="#pot1"
+    position="130 5.5 -150"
+    scale="2 2 2">
+    </a-entity>
+
+
+    <a-entity
+    gltf-model="#sofa"
+    position="112 17 -105"
+    scale="2 2 2"
+    rotation="0 90 0">
+    </a-entity>
+
+    <a-entity
+    gltf-model="#tv"
+    position="132 10 -85"
+    scale="2 2 2"
+    rotation="0 90 0">
+    </a-entity>
+
+    <a-entity
+    gltf-model="#tvstand"
+    position="132 5 -90"
+    scale="3 3 3"
+    rotation="0 180 0">
+    </a-entity>
+
+    <a-entity
+    gltf-model="#dog"
+    position="148 1.5 -65"
+    scale="2 2 2">
+    </a-entity>
+
+    <a-entity
+            gltf-model="#couch"
+            position="-10 3 -5"
+            scale="2 2 2">
+    </a-entity>
+
+    <a-entity
+            gltf-model="#bigtree"
+            position="-15 0 -10"
+            scale="2 2 2">
+    </a-entity>
+
+    <a-entity
+            gltf-model="#vine"
+            position="-25 0.5 -20"
+            scale="2 2 2">
+    </a-entity>
+
+    <a-entity
+            gltf-model="#bed"
+            position="111 17 -120"
+            scale="5 5 5">
+    </a-entity>
+
+    <a-entity
+            gltf-model="#couch"
+            position="-10 3 -5"
+            scale="2 2 2">
+    </a-entity>
+
+    <a-entity
+            gltf-model="#tree"
+            position="-10 0.5 -20"
+            scale="2 2 2">
+
+    <a-entity
+            gltf-model="#villa"
+            position="0 0.5 0"
+            scale="2 2 2">
+    </a-entity>
+
+</a-plane>
+
+    <!-- Ground -->
+<a-plane 
+    src="#grassTexture"
+    rotation="-90 0 0"
+    width="200"
+    height="200"
+    repeat="50 50"
+    position="75 0 0">
+</a-plane>
+
+
+    <!-- Car -->
+<a-entity id="car"
+            gltf-model="#car"
+            position="75 0.5 -25"
+            scale="0.02 0.02 0.02">
+
+</a-entity>
+
+
+    <!-- Camera -->
+<a-entity 
+    camera
+    position="75 10 10"
+    wasd-controls="fly: true; acceleration: 200"
+    look-controls="pointerLockEnabled: true">
+</a-entity>
+
+    </a-scene>
+
+   
+</body>
+</html>
